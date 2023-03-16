@@ -41,4 +41,4 @@ These are the name, prefix, and brief descriptions of each module implemented by
 
 | Class Name | Prefix | Description |
 |-|-|-|
-| `BaseModule` | None (not prefixed) | A module with most system commands. Does not contain any modding functionality. |
+| `BaseModule` | `base` (not prefixed) | A module with most system commands. Does not contain any modding functionality. |
