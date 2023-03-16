@@ -64,8 +64,12 @@ Parameters:
 - newLocalPath: `string`
     - The new directory to switch to (directory can be relative)
 
+---
+
 #### `clear`
 Clears the shell buffer.
+
+---
 
 #### `compress`
 Compresses a file or folder into a given type.
@@ -82,12 +86,16 @@ Parameters:
     - The amount to compress the file.
     - Default Value: `Optimal`
 
+---
+
 #### `del`
 Deletes a file or directory
 
 Parameters:
 - path: `string`
     - The file or directory to delete.
+
+---
 
 #### `dir`
 Lists every directory and file in the path given. This does not include subdirectories.
@@ -97,12 +105,16 @@ Parameters:
     - The path to search.
     - Default Value: `.`
 
+---
+
 #### `echo`
 Prints a given message.
 
 Parameters:
 - msg: `string`
     - The message to print.
+
+---
 
 #### `exit`
 Exit the shell. Another name for [`quit`](#quit)
@@ -112,6 +124,8 @@ Parameters:
     - The exit code to close with.
     - Default Value: `0`
 
+---
+
 #### `explorer`
 Opens a given directory in File Explorer.
 
@@ -120,8 +134,12 @@ Parameters:
     - The path to open in File Explorer.
     - Default Value: `.`
 
+---
+
 #### `history`
 Prints the history of all reversable commands executed by the shell.
+
+---
 
 #### `permdel`
 Permanently deletes a file or directory
@@ -130,8 +148,12 @@ Parameters:
 - path: `string`
     - The path to permanently delete.
 
+---
+
 #### `srcmod`
 How about you find out for yourself.
+
+---
 
 #### `quit`
 Quit the shell.
@@ -140,6 +162,8 @@ Parameters:
 - code: `int`
     - The exit code to close with.
     - Default Value: `0`
+
+---
 
 #### `undo`
 Undoes a command or commands in the history *that can be undone*.
