@@ -42,3 +42,5 @@ These are the name, prefix, and brief descriptions of each module implemented by
 | Class Name | Prefix | Description |
 |-|-|-|
 | `BaseModule` | `base` (not prefixed) | A module with most system commands. Does not contain any modding functionality. |
+| `ClipboardModule` | `clipboard` | A module that handles commands related to the system clipboard. |
+| `CompressionModule` | `compress` | A module that handles compression to certain formats. |
