@@ -44,3 +44,4 @@ These are the name, prefix, and brief descriptions of each module implemented by
 | `BaseModule` | `base` (not prefixed) | A module with most system commands. Does not contain any modding functionality. |
 | `ClipboardModule` | `clipboard` | A module that handles commands related to the system clipboard. |
 | `CompressionModule` | `compress` | A module that handles compression to certain formats. |
+| `ExtractionModule` | `extract` | A module that handles extraction from certain compression formats. |
