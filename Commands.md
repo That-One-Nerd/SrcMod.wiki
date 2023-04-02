@@ -199,6 +199,27 @@ Prints the history of all reversable commands executed by the shell.
 
 ---
 
+#### `makedir`, `mkdir`
+Creates a directory at the given location.
+
+Parameters:
+- name: `string`
+    - The directory to create.
+
+---
+
+#### `makefile`, `mkfile`
+Creates a file at the given location with some optional text.
+
+Parameters:
+- name: `string`
+    - The file to create.
+- text: `string?`
+    - Optional text to write to the file. If set to `null`, no text will be written.
+    - Default Value: `null`
+
+---
+
 #### `permdel`
 Permanently deletes a file or directory.
 
@@ -214,6 +235,18 @@ Prints the contents of a given file to the console.
 Parameters:
 - file: `string`
     - The path of the file to print.
+
+---
+
+#### `run`
+Executes an external process in the shell. This command cannot be prematurely cancelled because even when cancelled, the process will continue to run in the shell. In the future, this may be fixed.
+
+Parameters:
+- name: `string`
+    - The name or location of the process to execute.
+- args: `string`
+    - The arguments to be supplied to the process.
+    - Default Value: ""
 
 ---
 
