@@ -371,6 +371,78 @@ Parameters:
 
 --- 
 
+### `config`
+
+#### `config add`, `config append`
+Appends an item to a configuration variable. The variable in question must be a list.
+
+Parameters:
+- name: `string`
+    - The name of the configuration variable.
+    - Possible Values:
+        - "GameDirectories"
+- value: `string`
+    - The value to append to the configuration variable.
+
+---
+
+#### `config delete`, `config remove`
+Removes a single item from a configuration variable. The variable in question must be a list.
+
+Parameters:
+- name: `string`
+    - The name of the configuration variable.
+    - Possible Values:
+        - "GameDirectories"
+- value: `string`
+    - The value to remove from the configuration variable.
+
+---
+
+#### `config display`, `config list`
+Displays the configuration information on the console. Depending on the value of the parameter `mode`, the shell may display a single configuration option or multiple configuration options.
+
+Parameters:
+- mode: `ConfigDisplayMode`
+    - The type of information to display.
+    - Default Value: `All`
+    - Possible Values:
+        - `Raw`
+            - Displays all configuration info in raw format.
+        - `All`
+            - Displays all configuration info in a styled format.
+        - `GameDirectories`
+            - Displays the list of accepted Steam game directories to search in.
+        - `RunUnsafeCommands`
+            - Displays whether or not the shell executes unsafe commands without prompting the user.
+
+---
+
+#### `config reset`
+Resets a single or multiple configuration variables to their default values.
+
+Parameters:
+- name: `string`
+    - The name of the configuration variable.
+    - Possible Values:
+        - "All"
+        - "GameDirectories"
+        - "RunUnsafeCommands"
+
+#### `config set`
+Changes the value of a single configuration variable. The variable in question must be a single value.
+
+Parameters:
+- name: `string`
+    - The name of the configuration variable to set.
+    - Possible Values:
+        - "GameDirectories"
+        - "RunUnsafeCommands"
+- value: `string`
+    - The value to set to the variable.
+
+---
+
 ### `extract`
 
 #### `extract gz`, `extract gzip`

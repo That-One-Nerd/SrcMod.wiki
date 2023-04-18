@@ -34,8 +34,6 @@ Inside the class will be the commands in that module.
 
 ---
 
-**Note: When using the `srcmod.dll` to add additional custom modules, the new modules will not be recognized due to a reflection bug. This will be fixed in the near future (see issue #2).**
-
 # Default Modules
 These are the name, prefix, and brief descriptions of each module implemented by default in SrcMod.
 
@@ -44,4 +42,5 @@ These are the name, prefix, and brief descriptions of each module implemented by
 | `BaseModule` | `base` (not prefixed) | A module with most system commands. Does not contain any modding functionality. |
 | `ClipboardModule` | `clipboard` | A module that handles commands related to the system clipboard. |
 | `CompressionModule` | `compress` | A module that handles compression to certain formats. |
+| `ConfigModule` | `config` | A module that handles configuration of the shell. |
 | `ExtractionModule` | `extract` | A module that handles extraction from certain compression formats. |
